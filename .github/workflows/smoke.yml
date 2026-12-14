@@ -1,9 +1,0 @@
-name: smoke
-on:
-  push:
-  workflow_dispatch:
-jobs:
-  t:
-    runs-on: [self-hosted, smoke]
-    steps:
-      - run: hostname; whoami; date
